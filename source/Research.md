@@ -57,7 +57,13 @@ Given **R186** is in use at Dyckman St and **R197** is in use at Van Cortlandt P
 
 **Hoyt St** both platforms have an additional exit at the far eastern-end of the platform; possibly used to be exit-only, I'm marking these as the "A" control areas (**R605A**, **R606A**). Then, in early Sept. 2023 an entrance was re-opened in the Macy's building at the western end of the S/B platform; I confirmed it's tracked as part of R606 so I'm calling that **R606B**.
 
-**Jay St** the south control area at Fulton St is noted as part of N103, with booth N103 being in the middle at Willoughby, so I'm calling this one **N103A**.
+**42 ST/PABT** in the 2009 booth closure maps, there were two unmanned HEET entrances on the west side of 8th Ave, **N62ANX** at 43rd St and **N62ASX** at 42nd St. In the 2024 DEIS for the PABT replacement, a new code ***N62B** is referenced at the northwest corner of 8th Ave and 42nd St, which lines up as a re-opened N62AS. Per Streetview, N62AN is also re-opened, but I'm not sure what code that would be given or which code these two entrances are tracked as.
+
+**Fulton St (J/Z)** - A080 is unattested but from the numbering pattern could be a S/B entrance at Ann St. In the blueprints from the screen door study, there is a walled off room that could have been stairs; there are also news sources referencing a closed entrance S/B at Ann St. I'm going to call that one A080.
+
+**Jackson Av (2/5)** has N/B and S/B entrances - N/B is a HEET entrance, using the otherwise unclaimed **R313** which fits the pattern (S/B is R312).
+
+**8 St - NYU** has booth codes for both the 8 St and Waverly Pl ends of the S/B platform, but a code only for the 8 St end of the N/B platform. There's an open entrance at Waverly Pl N/B; no unused code, and was marked **A38X** in 2009, so I'm going to mark that as **A038A** (A038 is N/B at 8 St).
 
 **Others (not added)**
 * Broadway (R512) - exit-only from N/B platform south of main entrace, mid-block between Broadway and 34th Ave

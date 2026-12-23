@@ -7,13 +7,13 @@ A007,5 AV/59 ST,5 Av/59 St,NQRW,BMT,M,W 59th St,5th-6th Aves,,Mez,,Open,,,0,40.7
 A010,57 ST-7 AV,57 St-7 Av,NQRW,BMT,M,7th Ave,W 57th St,,Mez,,Open,,,1,40.765483,-73.980052
 A011,57 ST-7 AV,57 St-7 Av,NQRW,BMT,M,7th Ave,W 55th St,,Mez,,Open,,,0,40.764215,-73.980980
 A013,49 ST,49 St,NQRW,BMT,M,7th Ave,W 49th St,,N/B,,Open,,,0,40.760438,-73.983603
-A014,49 ST,49 St,NQRW,BMT,M,7th Ave,W 47th St,,N/B,,Closed,,Temporary closure,0,40.759168,-73.984499
+A014,49 ST,49 St,NQRW,BMT,M,7th Ave,W 47th St,,N/B,,Open,,,0,40.759168,-73.984499
 A015,49 ST,49 St,NQRW,BMT,M,7th Ave,W 49th St,,S/B,,Open,,,1,40.760515,-73.983833
 A016,49 ST,49 St,NQRW,BMT,M,7th Ave,W 47th St,,S/B,,Open,,,0,40.759289,-73.984771
 A017,TIMES SQ-42 ST,Times Sq-42 St,ACENQRS1237W,BMT,M,Broadway,W 42nd St,SW cnr,Mez,,Closed,,,0,40.755739,-73.986583
 A021,TIMES SQ-42 ST,Times Sq-42 St,ACENQRS1237W,BMT,M,Broadway,W 40th St,,Mez,,Open,,,0,40.754362,-73.986878
 A022,34 ST-HERALD SQ,34 St-Herald Sq,BDFMNQRW,BMT,M,Broadway,W 34th St,E/S,Mez,,Open,,,0,40.749758,-73.987671
-A022A,34 ST-HERALD SQ,34 St-Herald Sq,BDFMNQRW,BMT,M,Broadway,W 34th-35th Sts,E/S,Mez,,Open,A022,Adjacent HEET,0,40.749937,-73.987555
+A022A,34 ST-HERALD SQ,34 St-Herald Sq,BDFMNQRW,BMT,M,Broadway,W 34th-35th Sts,E/S,Mez,,Open,A022,Exit-only?,0,40.749937,-73.987555
 A025,34 ST-HERALD SQ,34 St-Herald Sq,BDFMNQRW,BMT,M,Broadway,W 32nd St,,Mez,,Open,,,0,40.748484,-73.988165
 A026,28 ST,28 St,NRW,BMT,M,Broadway,W 29th St,,N/B,,Closed,,,0,40.746006,-73.988513
 A027,28 ST,28 St,NRW,BMT,M,Broadway,W 28th St,,N/B,,Open,,,1,40.745226,-73.988575
@@ -21,12 +21,14 @@ A028,28 ST,28 St,NRW,BMT,M,Broadway,W 29th St,,S/B,,Closed,,,0,40.746092,-73.988
 A029,28 ST,28 St,NRW,BMT,M,Broadway,W 28th St,,S/B,,Open,,,0,40.745372,-73.988930
 A030,23 ST,23 St,NRW,BMT,M,Broadway,E 23rd St,,N/B,,Open,,,1,40.741321,-73.989218
 A031,23 ST,23 St,NRW,BMT,M,Broadway,E 23rd St,,S/B,,Open,,,0,40.741622,-73.989395
+A032,23 ST,23 St,NRW,BMT,M,Broadway,E 22nd St,,N/B,,Open,A030,HEET,0,40.740669,-73.989317
 A033,14 ST-UNION SQ,14 St-Union Sq,LNQR456W,BMT,M,Broadway,E 16th St,,Mez,,Open,,,0,40.736348,-73.990458
 A034,14 ST-UNION SQ,14 St-Union Sq,LNQR456W,BMT,M,Broadway,E 14th-15th Sts,W/S,Mez,,Open,,,1,40.735263,-73.990857
 A035,14 ST-UNION SQ,14 St-Union Sq,LNQR456W,BMT,M,Union Sq E,E 15th St,,Mez,,Open,,,0,40.735106,-73.989819
 A036,14 ST-UNION SQ,14 St-Union Sq,LNQR456W,BMT,M,Broadway,E 15th St,E/S,Mez,,Open,A034,,0,40.735208,-73.990425
 A037,14 ST-UNION SQ,14 St-Union Sq,LNQR456W,BMT,M,Broadway,E 14th St,S/S,Mez,,Open,,,0,40.734895,-73.991081
 A038,8 ST-NYU,8 St-NYU,NRW,BMT,M,Broadway,E 8th St,,N/B,,Open,,,1,40.730528,-73.992250
+A038A,8 ST-NYU,8 St-NYU,NRW,BMT,M,Broadway,Waverly Pl,,N/B,,Open,A038,HEET,0,40.729692,-73.993039
 A039,8 ST-NYU,8 St-NYU,NRW,BMT,M,Broadway,E 8th St,,S/B,,Open,,,0,40.730658,-73.992561
 A040,8 ST-NYU,8 St-NYU,NRW,BMT,M,Broadway,Waverly Pl,,S/B,,Open,A039,,0,40.729808,-73.993173
 A041,PRINCE ST,Prince St,NRW,BMT,M,Broadway,Prince St,,N/B,,Open,,,1,40.724147,-73.997583
@@ -39,7 +41,7 @@ A049,CORTLANDT ST,Cortlandt St,RNW,BMT,M,Church St,Dey St,,Mez,Dey St Passageway
 A050,CORTLANDT ST,Cortlandt St,RNW,BMT,M,Church St,Dey St,,N/B,,Open,,,1,40.710986,-74.010709
 A051,CORTLANDT ST,Cortlandt St,RNW,BMT,M,Church St,Cortlandt St,,N/B,,Closed,,Pre-2010 closure,0,40.710359,-74.011118
 A052,CORTLANDT ST,Cortlandt St,RNW,BMT,M,Church St,Dey St,,S/B,Oculus WTC,Open,,,0,40.711233,-74.010862
-A053,CORTLANDT ST,Cortlandt St,RNW,BMT,M,Church St,Cortlandt St,,S/B,4 WTC,Open,,,,40.710424,-74.011325
+A053,CORTLANDT ST,Cortlandt St,RNW,BMT,M,Church St,Cortlandt St,,S/B,4 WTC,Open,,,0,40.710424,-74.011325
 A054,RECTOR ST,Rector St,NRW,BMT,M,Trinity Pl,Rector St,,N/B,,Open,,,1,40.707757,-74.012885
 A055,RECTOR ST,Rector St,NRW,BMT,M,Trinity Pl,Rector St,,S/B,,Open,,,0,40.707803,-74.013060
 A058,WHITEHALL S-FRY,Whitehall St-South Ferry,R1W,BMT,M,Whitehall St,Stone St,,Mez,,Open,,,,40.704104,-74.013209
@@ -51,15 +53,16 @@ A066,CANAL ST,Canal St,JNQRZ6W,BMT,M,Centre St,Canal St,SW cnr,Mez,,Open,,,0,40.
 A068,CANAL ST,Canal St,JNQRZ6W,BMT,M,Centre St,Canal St,,N/B,,Closed,,,0,40.717816,-73.999939
 A069,CHAMBERS ST,Chambers St,JZ456,BMT,M,Centre St,Chambers St,,Mez,,Open,,,0,40.712754,-74.004045
 A071,CHAMBERS ST,Chambers St,JZ456,BMT,M,Centre St,Duane St,,Mez,,Open,,,0,40.713941,-74.003157
-A076,FULTON ST,Fulton St,ACJZ2345,BMT,M,Nassau St,Ann St,,Mez,,Closed,,,0,40.710581,-74.007394
+A076,FULTON ST,Fulton St,ACJZ2345,BMT,M,Nassau St,Ann St,,N/B,,Closed,,,0,40.710633,-74.007468
 A077,FULTON ST,Fulton St,ACJZ2345,BMT,M,Nassau St,Fulton St,,N/B,,Open,,,0,40.710321,-74.007941
 A078,FULTON ST,Fulton St,ACJZ2345,BMT,M,Nassau St,John St,,N/B,,Closed,,,0,40.709587,-74.008491
-A079,FULTON ST,Fulton St,ACJZ2345,BMT,M,Nassau St,Beekman St,,N/B,,Closed,,,0,40.711049,-74.006729
+A079,FULTON ST,Fulton St,ACJZ2345,BMT,M,Nassau St,Beekman St,,S/B,,Closed,,,0,40.711128,-74.006497
+A080,FULTON ST,Fulton St,ACJZ2345,BMT,M,Nassau St,Ann St,,S/B,,Closed,,Pre-2010 closure; inferred code,0,40.710544,-74.007298
 A081,FULTON ST,Fulton St,ACJZ2345,BMT,M,Nassau St,Fulton St,,S/B,,Open,,,0,40.710149,-74.007598
 A082,FULTON ST,Fulton St,ACJZ2345,BMT,M,Nassau St,John St,,S/B,,Open,,,0,40.709516,-74.008408
 A083,BROAD ST,Broad St,JZ,BMT,M,Broad St,Wall St,,Mez,,Open,,,1,40.707018,-74.010754
-A084,BROAD ST,Broad St,JZ,BMT,M,Broad St,Exchange Pl,,S/B,,Open,,,0,40.705802,-74.011540
-A085,BROAD ST,Broad St,JZ,BMT,M,Broad St,Exchange Pl,,N/B,,Open,,,0,40.705824,-74.011261
+A085,BROAD ST,Broad St,JZ,BMT,M,Broad St,Exchange Pl,,S/B,,Open,,,0,40.705802,-74.011540
+A084,BROAD ST,Broad St,JZ,BMT,M,Broad St,Exchange Pl,,N/B,,Open,,,0,40.705824,-74.011261
 B001,ATLANTIC AVE,Atlantic Av-Barclays Ctr,BDNQR2345,BMT,Bk,St Felix St,Hansen Pl,,Mez,,Open,R610,,0,40.685000,-73.977242
 B002,ATLANTIC AVE,Atlantic Av-Barclays Ctr,BDNQR2345,BMT,Bk,St Felix St,Atlantic Terminal,,Mez,LIRR Atlantic Terminal,Open,R610,,0,40.684484,-73.976983
 B004,7 AV,7 Av,BQ,BMT,Bk,Flatbush Ave,"Park Pl, Carlton Ave",,Mez,,Open,,,1,40.677387,-73.972611
@@ -90,7 +93,7 @@ B029,BRIGHTON BEACH,Brighton Beach,BQ,BMT,Bk,Brighton Beach Ave,Brighton 7th St,
 B031,BRIGHTON BEACH,Brighton Beach,BQ,BMT,Bk,Brighton Beach Ave,Brighton 5th St,,Mez,,Open,,,0,40.577471,-73.962049
 B032,OCEAN PKWY,Ocean Pkwy,Q,BMT,Bk,Brighton Beach Ave,Ocean Pkwy,,Mez,,Open,,,1,40.576347,-73.967648
 B034,OCEAN PKWY,Ocean Pkwy,Q,BMT,Bk,Brighton Beach Ave,W 1st St,,Mez,,Open,,,0,40.576412,-73.969514
-C001,BOROUGH HALL,Court St,R2345,BMT,Bk,Montague St,Clinton St,,Mez,,Closed,,Temporary closure,0,40.694341,-73.992617
+C001,BOROUGH HALL,Court St,R2345,BMT,Bk,Montague St,Clinton St,,Mez,,Open,,,0,40.694341,-73.992617
 C003,JAY ST-METROTEC,Jay St-MetroTech,R,BMT,Bk,Willoughby St,Lawrence St,,Mez,,Open,,,1,40.692191,-73.986167
 C004,JAY ST-METROTEC,Jay St-MetroTech,R,BMT,Bk,Willoughby St,Bridge St,,Mez,,Open,,,0,40.692102,-73.985284
 C006,DEKALB AV,DeKalb Av,BDNQR,BMT,Bk,Flatbush Ave Ext,Fleet St,,Mez,,Open,C008,,0,40.691264,-73.982160
@@ -114,8 +117,8 @@ C023,BAY RIDGE AV,Bay Ridge Av,R,BMT,Bk,4th Ave,Bay Ridge Ave,,Mez,,Open,,,1,40.
 C024,77 ST,77 St,R,BMT,Bk,4th Ave,77th St,,Mez,,Open,,,1,40.629605,-74.025570
 C025,86 ST,86 St,R,BMT,Bk,4th Ave,86th St,,Mez,,Open,,,1,40.622529,-74.028464
 C026,86 ST,86 St,R,BMT,Bk,4th Ave,85th St,,Mez,,Open,,,0,40.623387,-74.028124
-C027,BAY RIDGE-95 ST,Bay Ridge-95 St,R,BMT,Bk,4th Ave,95th St,,Mez,,Open,,,,40.616136,-74.031072
-C028,BAY RIDGE-95 ST,Bay Ridge-95 St,R,BMT,Bk,4th Ave,93rd St,,Mez,,Open,,,,40.617410,-74.030552
+C027,BAY RIDGE-95 ST,Bay Ridge-95 St,R,BMT,Bk,4th Ave,95th St,,Mez,,Open,,,1,40.616136,-74.031072
+C028,BAY RIDGE-95 ST,Bay Ridge-95 St,R,BMT,Bk,4th Ave,93rd St,,Mez,,Open,,,0,40.617410,-74.030552
 D001,8 AV,8 Av,N,BMT,Bk,Sea Beach Line (61st-62nd Sts),7th Ave,,Mez,,Open,,,0,40.635374,-74.012540
 D002,8 AV,8 Av,N,BMT,Bk,Sea Beach Line (61st-62nd Sts),8th Ave,,Mez,,Open,,,1,40.634661,-74.010829
 D003,FT HAMILTON PKY,Fort Hamilton Pkwy,N,BMT,Bk,Sea Beach Line (61st-62nd Sts),Fort Hamilton Pkwy,,Mez,,Open,,,1,40.632122,-74.006562
@@ -146,7 +149,7 @@ E013,20 AV,20 Av,D,BMT,Bk,86th St,20th Ave,,Mez,,Open,,,1,40.604554,-73.998159
 E014,BAY PKWY,Bay Pkwy,D,BMT,Bk,86th St,Bay Pkwy,,Mez,,Open,,,1,40.601988,-73.993888
 E015,25 AV,25 Av,D,BMT,Bk,86th St,25th Ave,,Mez,,Open,,,1,40.597889,-73.987126
 E016,BAY 50 ST,Bay 50 St,D,BMT,Bk,Stillwell Ave,Bay 50th St,,Mez,,Open,,,1,40.588228,-73.983651
-G001,CONEY IS-STILLW,Coney Island-Stillwell Av,DFNQ,BMT,Bk,Stillwell Ave,Surf Ave,,Mez,,Open,,,1,40.576587,-73.980969
+G001,CONEY IS-STILLW,Coney Island-Stillwell Av,DFNQ,BMT,Bk,Stillwell Ave,Surf Ave,,Mez,,Open,,,0,40.576587,-73.980969
 G009,CONEY IS-STILLW,Coney Island-Stillwell Av,DFNQ,BMT,Bk,Stillwell Ave,Mermaid Ave,,Mez,,Open,,,1,40.577003,-73.980885
 G011,W 8 ST-AQUARIUM,W 8 St-NY Aquarium,FQ,BMT,Bk,W Brighton Ave,W 8th St,,Mez,,Open,,,1,40.575939,-73.976552
 G015,W 8 ST-AQUARIUM,W 8 St-NY Aquarium,FQ,BMT,Bk,W Brighton Ave,W 6th St,,Mez,,Open,,,0,40.576453,-73.974926
@@ -223,7 +226,7 @@ J028,75 ST-ELDERTS,75 St-Elderts Ln,JZ,BMT,Q,Jamaica Ave,75th St,,Mez,,Open,,,1,
 J029,85 ST-FOREST PK,85 St-Forest Pkwy,J,BMT,Q,Jamaica Ave,Forest Pkwy,,Mez,,Closed,,,0,40.692311,-73.860886
 J030,85 ST-FOREST PK,85 St-Forest Pkwy,J,BMT,Q,Jamaica Ave,85th St,,Mez,,Open,,,1,40.692523,-73.859087
 J031,WOODHAVEN BLVD,Woodhaven Blvd,JZ,BMT,Q,Jamaica Ave,Woodhaven Blvd,,Mez,,Open,,,1,40.693575,-73.852431
-J032,WOODHAVEN BLVD,Woodhaven Blvd,JZ,BMT,Q,Jamaica Ave,85th St,,Mez,,Open,,,0,40.694192,-73.850670
+J032,WOODHAVEN BLVD,Woodhaven Blvd,JZ,BMT,Q,Jamaica Ave,95th St,,Mez,,Open,,,0,40.694192,-73.850670
 J033,104 ST,104 St,JZ,BMT,Q,Jamaica Ave,102nd St,,Mez,,Closed,,Mez demolished,0,40.695178,-73.845169
 J034,104 ST,104 St,JZ,BMT,Q,Jamaica Ave,104th St,,Mez,,Open,,,1,40.695198,-73.843425
 J035,111 ST,111 St,J,BMT,Q,Jamaica Ave,111th St,,Mez,,Open,,,1,40.696954,-73.837049
@@ -300,7 +303,8 @@ N056,50 ST,50 St,CE,IND,M,8th Ave,W 50th St,,N/B,,Open,,,0,40.762225,-73.985996
 N057,50 ST,50 St,CE,IND,M,8th Ave,W 50th St,,S/B,,Open,,,1,40.762030,-73.986485
 N060,42 ST-PORT AUTH,42 St-Port Authority Bus Terminal,ACENGRS1237W,IND,M,8th Ave,W 44th St,,Mez,,Open,,,0,40.758427,-73.988925
 N062,42 ST-PORT AUTH,42 St-Port Authority Bus Terminal,ACENQRS1237W,IND,M,8th Ave,W 41st St,,Mez,Port Authority Bus Terminal,Open,,,0,40.757884,-73.989434
-N062A,42 ST-PORT AUTH,42 St-Port Authority Bus Terminal,ACENQRS1237W,IND,M,8th Ave,W 42nd St,,Mez,,Open,,,1,40.757368,-73.989596
+N062A,42 ST-PORT AUTH,42 St-Port Authority Bus Terminal,ACENQRS1237W,IND,M,8th Ave,W 42nd St,E/S,Mez,,Open,,,1,40.757368,-73.989596
+N062B,42 ST-PORT AUTH,42 St-Port Authority Bus Terminal,ACENQRS1237W,IND,M,8th Ave,W 42nd St,W/S,Mez,,Open,,HEET,0,40.757278,-73.989916
 N063,42 ST-PORT AUTH,42 St-Port Authority Bus Terminal,ACENQRS1237W,IND,M,8th Ave,W 40th St,,Mez,,Open,,,0,40.756132,-73.990588
 N063A,42 ST-PORT AUTH,42 St-Port Authority Bus Terminal,ACENQRS1237W,IND,M,8th Ave,W 40th St,N/S,Mez,,Open,,,1,40.756194,-73.990450
 N064,34 ST-PENN STA,34 St-Penn Station,ACE,IND,M,8th Ave,W 35th St,,Mez,,Closed,,,0,40.752801,-73.993032
@@ -340,7 +344,7 @@ N100,HIGH ST,High St,AC,IND,Bk,High St,Cadman Plaza W,,Mez,,Open,,,1,40.699437,-
 N101,HIGH ST,High St,AC,IND,Bk,High St,Brooklyn Bridge Blvd,,Mez,,Open,,,0,40.699315,-73.989058
 N102,JAY ST-METROTEC,Jay St-MetroTech,ACF,IND,Bk,Jay St,Myrtle Ave,,Mez,,Open,,,0,40.693401,-73.987229
 N103,JAY ST-METROTEC,Jay St-MetroTech,ACF,IND,Bk,Jay St,Willoughby St,,Mez,,Open,,,1,40.692242,-73.987414
-N103A,JAY ST-METROTEC,Jay St-MetroTech,ACF,IND,Bk,Jay St,Fulton St,,Mez,,Open,N103,,0,40.691725,-73.987348
+N104,JAY ST-METROTEC,Jay St-MetroTech,ACF,IND,Bk,Jay St,Fulton St,,Mez,,Open,N103,,0,40.691725,-73.987348
 N108,HOYT-SCHER,Hoyt-Schermerhorn Sts,ACG,IND,Bk,Schermerhorn St,Hoyt-Bond Sts,,Mez,,Open,,,1,40.688543,-73.984885
 N110,LAFAYETTE AV,Lafayette Av,C,IND,Bk,Fulton St,S Oxford St,,Mez,,Open,,,1,40.686058,-73.973789
 N111,CLINTON-WASH AV,Clinton-Washington Avs,C,IND,Bk,Fulton St,Clinton Ave,,N/B,,Open,,,1,40.683625,-73.966928
@@ -360,7 +364,7 @@ N120,UTICA AV,Utica Av,AC,IND,Bk,Fulton St,Utica Ave,,Mez,,Open,,,1,40.679317,-7
 N120A,UTICA AV,Utica Av,AC,IND,Bk,Fulton St,Stuyvesant Ave,,Mez,,Open,,,0,40.679423,-73.931975
 N121B,RALPH AV,Ralph Av,C,IND,Bk,Fulton St,Ralph Ave,,Mez,,Open,,,1,40.678841,-73.921089
 N121C,RALPH AV,Ralph Av,C,IND,Bk,Fulton St,Howard Ave,,Mez,,Closed,,,0,40.678782,-73.919918
-N122,ROCKAWAY AV,Rockaway Av,C,IND,Bk,Fulton St,Thomad S Boyland St,,Mez,,Open,,,1,40.678432,-73.913568
+N122,ROCKAWAY AV,Rockaway Av,C,IND,Bk,Fulton St,Thomas S Boyland St,,Mez,,Open,,,1,40.678432,-73.913568
 N123A,ROCKAWAY AV,Rockaway Av,C,IND,Bk,Fulton St,Rockaway Ave,,S/B,,Exit-only,N123B,,0,40.678182,-73.910759
 N123B,ROCKAWAY AV,Rockaway Av,C,IND,Bk,Fulton St,Rockaway Ave,,N/B,,Open,,,0,40.678371,-73.910837
 N124,BROADWAY JCT,Broadway Junction,ACJLZ,IND,Bk,Fulton St,Van Sinderen Ave,,Mez,,Open,,,1,40.678216,-73.903970
@@ -380,11 +384,11 @@ N137,104 ST,104 St,A,IND,Q,Liberty Ave,104th St,,Mez,,Open,,,1,40.681997,-73.836
 N138,111 ST,111 St,A,IND,Q,Liberty Ave,109th St,,Mez,,Open,,,0,40.684097,-73.832792
 N139,111 ST,111 St,A,IND,Q,Liberty Ave,111th St,,Mez,,Open,,,1,40.684747,-73.831121
 N141,OZONE PK LEFFRT,Ozone Park-Lefferts Blvd,A,IND,Q,Liberty Ave,Lefferts Blvd,,Mez,,Open,,,1,40.686134,-73.824467
-N181,AQUEDUCT N.COND,Aqueduct-N Conduit Av,A,IND,Q,Rockaway Beach Branch (Aqueduct Rd),N Conduit Ave,,Mez,,Closed,,Temporary closure,1,40.667025,-73.833471
+N181,AQUEDUCT N.COND,Aqueduct-N Conduit Av,A,IND,Q,Rockaway Beach Branch (Aqueduct Rd),N Conduit Ave,,Mez,,Open,,,1,40.667025,-73.833471
 N181A,AQUEDUCT RACETR,Aqueduct Racetrack,A,IND,Q,Rockaway Beach Branch (Aqueduct Rd),Pitkin Ave,,N/B,,Open,,,0,40.672233,-73.835724
-N182,HOWARD BCH JFK,Howard Beach-JFK Airport,A,IND,Q,,,,,,Open,,,,,
+N182,HOWARD BCH JFK,Howard Beach-JFK Airport,A,IND,Q,103rd St,159th Ave,,Mez,,Open,,,1,40.660401,-73.830341
 N182A,HOWARD BCH JFK,Howard Beach-JFK Airport,A,IND,Q,,,,,,Closed,,Pre-2010 closure,0,,
-N183,BROAD CHANNEL,Broad Channel,AS,IND,Q,Rockaway Beach Branch (West Rd),Noel Rd,,Mez,,Closed,,Temporary closure,1,40.608010,-73.815874
+N183,BROAD CHANNEL,Broad Channel,AS,IND,Q,Rockaway Beach Branch (West Rd),Noel Rd,,Mez,,Open,,,1,40.608010,-73.815874
 N184,BEACH 90 ST,Beach 90 St,AS,IND,Q,Rockaway Fwy,Beach 90th St,,Mez,,Open,,,1,40.587930,-73.814021
 N185,BEACH 98 ST,Beach 98 St,AS,IND,Q,Rockaway Fwy,Beach 98th St,,Mez,,Open,,,1,40.585466,-73.820341
 N186,BEACH 105 ST,Beach 105 St,AS,IND,Q,Rockaway Fwy,Beach 105th St,,Mez,,Open,,,1,40.583309,-73.827324
@@ -435,7 +439,9 @@ N305B,LEXINGTON AV/53,Lexington Av/53 St,EM6,IND,M,E 53rd St,E 52nd St,N/S,Mez,,
 N306,LEXINGTON AV/53,Lexington Av/53 St,EM6,IND,M,E 53rd St,3rd Ave,E/S,Mez,,Open,,,1,40.757631,-73.969198
 N306A,LEXINGTON AV/53,Lexington Av/53 St,EM6,IND,M,E 53rd St,3rd Ave,W/S,Mez,,Open,N306,HEET,0,40.757821,-73.969681
 N307,COURT SQ-23 ST,Court Sq-23 St,EMG,IND,Q,44th Dr,21st St,,Mez,,Open,,,1,40.748144,-73.947017
-N308,COURT SQ-23 ST,Court Sq-23 St,EMG,IND,Q,44th Dr,23rd St,,Mez,,Open,N307,,0,40.747688,-73.944839
+N307A,COURT SQ-23 ST,Court Sq-23 St,EMG,IND,Q,44th Dr,21st St,S/S,Mez,,Exit-only,N307,,0,40.747968,-73.947042
+N307B,COURT SQ-23 ST,Court Sq-23 St,EMG,IND,Q,44th Dr,23rd St,,S/B,,Open,N307,,0,40.747700,-73.944757
+N308,COURT SQ-23 ST,Court Sq-23 St,EMG,IND,Q,44th Dr,23rd St,,Mez,,Closed,,,0,40.747811,-73.944929
 N309A,QUEENS PLAZA,Queens Plaza,EMR,IND,Q,Jackson Ave,Queens Blvd,,Mez,,Open,,,1,40.748776,-73.937720
 N310,QUEENS PLAZA,Queens Plaza,EMR,IND,Q,Northern Blvd,41st Ave,,Mez,,Open,,,0,40.749623,-73.936253
 N311,36 ST,36 St,MR,IND,Q,Northern Blvd,34th St,,N/B,,Open,,,0,40.751928,-73.930100
@@ -457,8 +463,8 @@ N327,GRAND-NEWTOWN,Grand Av-Newtown,MR,IND,Q,Queens Blvd,Broadway,,Mez,,Open,,,1
 N329,WOODHAVEN BLVD,Woodhaven Blvd,MR,IND,Q,Queens Blvd,Woodhaven Blvd,,Mez,,Open,,,1,40.733311,-73.869742
 N329A,WOODHAVEN BLVD,Woodhaven Blvd,MR,IND,Q,Queens Blvd,Horace Harding Blvd,,Mez,,Open,,,0,40.733147,-73.868760
 N330,63 DR-REGO PARK,63 Dr-Rego Park,MR,IND,Q,Queens Blvd,63rd Dr,,Mez,,Open,,,1,40.729811,-73.861478
-N330B,63 DR-REGO PARK,63 Dr-Rego Park,MR,IND,Q,Queens Blvd,64th Ave,,Mez,,Closed,,Moved to N330,0,40.729583,-73.860851
-N330C,63 DR-REGO PARK,63 Dr-Rego Park,MR,IND,Q,Queens Blvd,63rd Rd,,Mez,,Open,,,0,40.730187,-73.862484
+N330B,63 DR-REGO PARK,63 Dr-Rego Park,MR,IND,Q,Queens Blvd,63rd Dr,,Mez,,Closed,,Moved to N330,0,40.729847,-73.861568
+N330C,63 DR-REGO PARK,63 Dr-Rego Park,MR,IND,Q,Queens Blvd,64th Ave,,Mez,,Open,,,0,40.729522,-73.860647
 N331,67 AV,67 Av,MR,IND,Q,Queens Blvd,67th Ave,,Mez,,Open,,,1,40.726795,-73.853224
 N332,67 AV,67 Av,MR,IND,Q,Queens Blvd,67th Dr,,Mez,,Open,,,0,40.726274,-73.851969
 N333,FOREST HILLS 71,Forest Hills-71 Av,EFMR,IND,Q,Queens Blvd,70th Rd,,Mez,,Open,,,0,40.722009,-73.845240
@@ -468,16 +474,18 @@ N334B,75 AV,75 Av,EF,IND,Q,Queens Blvd,75th Ave-75th Rd,,Mez,,Open,,,1,40.718419
 N335,KEW GARDENS,Kew Gardens-Union Tpke,EF,IND,Q,Queens Blvd,78th Ave,,Mez,,Open,,,0,40.714753,-73.831755
 N336,KEW GARDENS,Kew Gardens-Union Tpke,EF,IND,Q,Queens Blvd,80th Rd,,Mez,,Open,,,1,40.713960,-73.830478
 N337,BRIARWOOD,Briarwood,EF,IND,Q,Van Wyck Expy,Main St,,Mez,,Open,,,1,40.708255,-73.820060
-N338,SUTPHIN BLVD,Sutphin Blvd,F,IND,Q,Hillside Ave,Sutphin Blvd,,Mez,,Open,,,1,40.705756,-73.809698
-N338B,SUTPHIN BLVD,Sutphin Blvd,F,IND,Q,Hillside Ave,144th St,,Mez,,Open,,,0,40.705164,-73.811745
+N338,SUTPHIN BLVD,Sutphin Blvd,F,IND,Q,Hillside Ave,144th St,,Mez,,Open,,,0,40.705164,-73.811745
+N338B,SUTPHIN BLVD,Sutphin Blvd,F,IND,Q,Hillside Ave,Sutphin Blvd,,Mez,,Open,,,1,40.705756,-73.809698
 N339,PARSONS BLVD,Parsons Blvd,F,IND,Q,Hillside Ave,153rd St,,Mez,,Open,,,0,40.707283,-73.804251
 N339A,PARSONS BLVD,Parsons Blvd,F,IND,Q,Hillside Ave,Parsons Blvd,,Mez,,Open,,,1,40.707694,-73.802805
 N340,169 ST,169 St,F,IND,Q,Hillside Ave,168th St,,Mez,,Open,,,0,40.710007,-73.794704
 N340A,169 ST,169 St,F,IND,Q,Hillside Ave,169th St,,Mez,,Open,,,1,40.710743,-73.793044
-N342,JAMAICA 179 ST,Jamaica-179 St,F,IND,Q,Hillside Ave,168th St,,Mez,,Open,,,0,40.712491,-73.784454
-N343,JAMAICA 179 ST,Jamaica-179 St,F,IND,Q,Hillside Ave,169th St,,Mez,,Open,,,1,40.712759,-73.783204
-N400,COURT SQ,Court Sq,EMG,IND,Q,Jackson Ave,Pearson St,,Mez,,Open,N400A,,0,40.746148,-73.944861
+N342,JAMAICA 179 ST,Jamaica-179 St,F,IND,Q,Hillside Ave,179th St,,Mez,,Open,,,0,40.712491,-73.784454
+N343,JAMAICA 179 ST,Jamaica-179 St,F,IND,Q,Hillside Ave,179th Pl,,Mez,,Open,,,1,40.712759,-73.783204
+N400,COURT SQ,Court Sq,EMG,IND,Q,Jackson Ave,Court Sq,,Mez,,Open,N400A,,0,40.746392,-73.944094
 N400A,COURT SQ,Court Sq,EMG,IND,Q,Jackson Ave,23rd St,,Mez,,Open,,,1,40.747258,-73.944791
+N400B,COURT SQ,Court Sq,EMG,IND,Q,Jackson Ave,45th Ave,,Mez,,Open,N400A,Adjacent C/A,0,40.746662,-73.943826
+N400C,COURT SQ,Court Sq,EMG,IND,Q,Jackson Ave,Pearson St,,Mez,,Open,N400A,Adjacent C/A,0,40.746206,-73.944964
 N401,21 ST,21 St,G,IND,Q,Jackson Ave,21st St,,Mez,,Open,,,1,40.744547,-73.948819
 N402,21 ST,21 St,G,IND,Q,Jackson Ave,11th St,,Mez,,Closed,,,0,40.743598,-73.950626
 N403,GREENPOINT AV,Greenpoint Av,G,IND,Bk,Manhattan Ave,India St,,S/B,,Open,N405,,0,40.732215,-73.954700
@@ -514,7 +522,7 @@ N502,42 ST-BRYANT PK,42 St-Bryant Pk,BDFM7,IND,M,6th Ave,W 42nd St,N/S,Mez,,Open
 N503,42 ST-BRYANT PK,42 St-Bryant Pk,BDFM7,IND,M,6th Ave,W 42nd St,S/S,Mez,,Open,,,1,40.754661,-73.984222
 N504,42 ST-BRYANT PK,42 St-Bryant Pk,BDFM7,IND,M,6th Ave,W 40th St,,Mez,,Open,,,0,40.753588,-73.985003
 N505,34 ST-HERALD SQ,34 St-Herald Sq,BDFMNQRW,IND,M,6th Ave,W 35th St,,Mez,,Open,,,0,40.750460,-73.987288
-N505A,34 ST-HERALD SQ,34 St-Herald Sq,BDFMNQRW,IND,M,6th Ave,W 34th-35th St,,Mez,,Open,N505,Adjacent HEET,0,40.750207,-73.987362
+N505A,34 ST-HERALD SQ,34 St-Herald Sq,BDFMNQRW,IND,M,6th Ave,W 34th-35th St,,Mez,,Open,N505,Exit-only?,0,40.750207,-73.987362
 N506,34 ST-HERALD SQ,34 St-Herald Sq,BDFMNQRW,IND,M,6th Ave,W 34th St,W/S,Mez,,Open,,,1,40.749915,-73.988016
 N507,34 ST-HERALD SQ,34 St-Herald Sq,BDFMNQRW,IND,M,6th Ave,W 33rd St,,Mez,,Open,,,1,40.748765,-73.988580
 N508,23 ST,23 St,FM,IND,M,6th Ave,W 23rd St,,S/B,,Open,,,0,40.742974,-73.992986
@@ -576,9 +584,11 @@ N601A,LEXINGTON AV/63,Lexington Av/63 St,F,IND,M,E 63rd St,3rd Ave,,Mez,,Open,,,
 N602,ROOSEVELT ISLND,Roosevelt Island,F,IND,M,63rd St Tunnel,West Rd,,Mez,,Open,,,1,40.759131,-73.953320
 N603,21 ST-QNSBRIDGE,21 St-Queensbridge,F,IND,Q,41st Ave,21st St,,Mez,,Open,,,1,40.754141,-73.942241
 N604,JAMAICA VAN WK,Jamaica-Van Wyck,E,IND,Q,Van Wyck Expy,Jamaica Ave,,Mez,,Open,,,1,40.702147,-73.816559
-N605,SUTPHIN-ARCHER,Sutphin Blvd-Archer Av-JFK Airport,EJZ,IND,Q,Archer Ave,Sutphin Blvd,,Mez,,Open,,,1,40.700513,-73.807687
+N605,SUTPHIN-ARCHER,Sutphin Blvd-Archer Av-JFK Airport,EJZ,IND,Q,Archer Ave,Sutphin Blvd,S/S,Mez,,Open,,,1,40.700513,-73.807687
+N605A,SUTPHIN-ARCHER,Sutphin Blvd-Archer Av-JFK Airport,EJZ,IND,Q,Archer Ave,Sutphin Blvd,N/S,Mez,,Open,N605,,0,40.700655,-73.807735
 N606,JAMAICA CENTER,Jamaica Center-Parsons/Archer,EJZ,IND,Q,Archer Ave,Parsons Blvd,,Mez,,Open,,,1,40.702525,-73.799986
-N607,JAMAICA CENTER,Jamaica Center-Parsons/Archer,EJZ,IND,Q,Archer Ave,158th St,,Mez,,Open,,,0,40.701903,-73.802065
+N607,JAMAICA CENTER,Jamaica Center-Parsons/Archer,EJZ,IND,Q,Archer Ave,158th St,,Mez,,Open,,,0,40.701849,-73.802114
+N607A,JAMAICA CENTER,Jamaica Center-Parsons/Archer,EJZ,IND,Q,Archer Ave,153rd St,,Mez,,Open,N607,,0,40.702062,-73.801964
 N700,72 ST-2 AVE,72 St,Q,IND,M,2nd Ave,E 72nd St,,Mez,,Open,,,1,40.768587,-73.958582
 N700A,72 ST-2 AVE,72 St,Q,IND,M,2nd Ave,E 69th St,,Mez,,Open,,,0,40.767150,-73.959587
 N701,86 ST-2 AVE,86 St,Q,IND,M,2nd Ave,E 86th St,,Mez,,Open,,,1,40.777798,-73.951817
@@ -590,7 +600,7 @@ R101N,SOUTH FERRY,South Ferry,RW1,IRT,M,State St,Pearl St,,Mez,,Open,R101,,0,40.
 R101S,SOUTH FERRY,South Ferry,RW1,IRT,M,State St,Water St,,Mez,,Open,R101,,0,40.701989,-74.013515
 R102,RECTOR ST,Rector St,1,IRT,M,Greenwich St,Rector St,,N/B,,Open,,,1,40.707987,-74.013531
 R103,RECTOR ST,Rector St,1,IRT,M,Greenwich St,Rector St,,S/B,,Open,,,0,40.708069,-74.013643
-R106,WTC-CORTLANDT,WTC Cortlandt,1,IRT,M,Greenwich St,Vesey St,,S/B,,Closed,,Temporary closure,0,40.712241,-74.011970
+R106,WTC-CORTLANDT,WTC Cortlandt,1,IRT,M,Greenwich St,Vesey St,,S/B,,Open,,,0,40.712241,-74.011970
 R107,WTC-CORTLANDT,WTC Cortlandt,1,IRT,M,Greenwich St,Fulton St,,N/B,Oculus WTC Upper Level,Open,,,1,40.711874,-74.011978
 R107D,WTC-CORTLANDT,WTC Cortlandt,1,IRT,M,Greenwich St,Fulton St,,Mez,Oculus WTC Lower Level,Open,,,0,40.712009,-74.011999
 R108,WTC-CORTLANDT,WTC Cortlandt,1,IRT,M,Greenwich St,Cortlandt St,,S/B,,Open,,,0,40.711124,-74.012406
@@ -623,11 +633,11 @@ R131,23 ST,23 St,1,IRT,M,7th Ave,W 23rd St,,N/B,,Open,,,1,40.744049,-73.995505
 R132,23 ST,23 St,1,IRT,M,7th Ave,W 23rd St,,S/B,,Open,,,0,40.744178,-73.995810
 R133,28 ST,28 St,1,IRT,M,7th Ave,W 28th St,,N/B,,Open,,,1,40.747155,-73.993169
 R134,28 ST,28 St,1,IRT,M,7th Ave,W 28th St,,S/B,,Open,,,0,40.747338,-73.993553
-R135,34 ST-PENN STA,34 St-Penn Station,123,IRT,M,7th Ave,W 32nd St,,Mez,Penn Station NJ Transit,Open,,,1,40.749775,-73.991627
+R135,34 ST-PENN STA,34 St-Penn Station,123,IRT,M,7th Ave,W 32nd St,,Mez,Penn Station NJ Transit,Open,,,0,40.749775,-73.991627
 R137,34 ST-PENN STA,34 St-Penn Station,123,IRT,M,7th Ave,W 32nd St,,N/B,,Closed,,Temporary closure,,40.749730,-73.991437
 R138,34 ST-PENN STA,34 St-Penn Station,123ACE,IRT,M,7th Ave,W 33rd St,,Mez,Penn Station LIRR,Open,,,1,40.750331,-73.991103
 R139,34 ST-PENN STA,34 St-Penn Station,123,IRT,M,7th Ave,W 33rd St,,N/B,,Open,,,0,40.750250,-73.990915
-R140,34 ST-PENN STA,34 St-Penn Station,123ACE,IRT,M,7th Ave,W 33rd St,,S/B,,Closed,R138,HEET,0,40.750460,-73.991263
+R140,34 ST-PENN STA,34 St-Penn Station,123ACE,IRT,M,7th Ave,W 33rd St,,S/B,,Open,R138,HEET,0,40.750460,-73.991263
 R141,34 ST-PENN STA,34 St-Penn Station,123,IRT,M,7th Ave,W 34th St,,N/B,,Open,,,1,40.750913,-73.990390
 R142,34 ST-PENN STA,34 St-Penn Station,123ACE,IRT,M,7th Ave,W 34th St,,S/B,,Open,,,,40.751116,-73.990874
 R143,TIMES SQ-42 ST,Times Sq-42 St,1237ACENQRSW,IRT,M,7th Ave,W 40th St,,Mez,,Open,,,0,40.754715,-73.987910
@@ -687,8 +697,10 @@ R201,BOWLING GREEN,Bowling Green,45,IRT,M,Broadway,Battery Pl,,Mez,,Open,,,0,40.
 R202,BOWLING GREEN,Bowling Green,45,IRT,M,Broadway,State St,,Mez,,Open,,,0,40.704090,-74.014533
 R203,WALL ST,Wall St,45,IRT,M,Broadway,Rector St,,N/B,,Open,,,1,40.707395,-74.011880
 R203A,WALL ST,Wall St,45,IRT,M,Broadway,Pine St,,N/B,,Open,,,0,40.708056,-74.010748
-R204,WALL ST,Wall St,45,IRT,M,Broadway,Rector St,,S/B,,Open,,Historic booth (not active),1,40.707474,-74.012068
+R204,WALL ST,Wall St,45,IRT,M,Broadway,Rector St,SW cnr,S/B,71 Broadway,Open,,Historic booth (not active),1,40.707377,-74.012132
 R204A,WALL ST,Wall St,45,IRT,M,Broadway,Pine St,,S/B,Equitable Building,Open,,,0,40.708359,-74.011303
+R204B,WALL ST,Wall St,45,IRT,M,Broadway,Rector St,"NW cnr, N",S/B,,Open,R204,,0,40.707620,-74.011912
+R204C,WALL ST,Wall St,45,IRT,M,Broadway,Rector St,"NW cnr, S",S/B,,Open,R204,,0,40.707536,-74.011976
 R205,FULTON ST,Fulton St,ACJZ2345,IRT,M,Broadway,John St,,N/B,,Closed,,,0,40.710245,-74.009409
 R205A,FULTON ST,Fulton St,2345ACJZ,IRT,M,Broadway,Cortlandt St,,N/B,,Open,,,0,40.709736,-74.009958
 R206,FULTON ST,Fulton St,2345ACJZ,IRT,M,Broadway,Dey St,,S/B,,Open,,,0,40.710435,-74.009593
@@ -751,8 +763,8 @@ R256,116 ST,116 St,6,IRT,M,Lexington Ave,E 116th St,,S/B,,Open,,,1,40.798703,-73
 R257,116 ST,116 St,6,IRT,M,Lexington Ave,E 116th St,,N/B,,Open,,,0,40.798601,-73.941534
 R258,125 ST,125 St,456,IRT,M,Lexington Ave,E 125th St,,Mez,,Open,,,1,40.804336,-73.937325
 R259,138/GRAND CONC,138 St-Grand Concourse,45,IRT,Bx,Grand Concourse,E 138th St,,Mez,,Open,,,1,40.813223,-73.929808
-R260,149/GRAND CONC,149 St-Grand Concourse,245,IRT,Bx,,,,,,Open,,,,,
-R261,149/GRAND CONC,149 St-Grand Concourse,245,IRT,Bx,,,,,,Open,,,,,
+R260,149/GRAND CONC,149 St-Grand Concourse,245,IRT,Bx,Grand Concourse,E 149th St,SW cnr,Mez,,Open,,,0,40.818332,-73.927667
+R261,149/GRAND CONC,149 St-Grand Concourse,245,IRT,Bx,Grand Concourse,E 149th St,SE cnr,Mez,,Open,,,1,40.818354,-73.927267
 R262,161/YANKEE STAD,161 St-Yankee Stadium,4BD,IRT,Bx,River Ave,E 161st St,,Mez,,Open,,,0,40.827873,-73.925914
 R262A,161/YANKEE STAD,161 St-Yankee Stadium,4BD,IRT,Bx,River Ave,E 160th St,N,Mez,,Open,,,1,40.827507,-73.926311
 R262B,161/YANKEE STAD,161 St-Yankee Stadium,4BD,IRT,Bx,River Ave,E 160th St,S,Mez,,Open,,,1,40.827424,-73.926362
@@ -778,7 +790,8 @@ R308,145 ST,145 St,3,IRT,M,Malcolm X Blvd,W 145th St,,S/B,,Open,,,1,40.820506,-7
 R309,HARLEM 148 ST,Harlem-148 St,3,IRT,M,W 149th St,Adam Clayton Powell Jr Blvd,,Mez,,Open,,,1,40.824059,-73.936944
 R310,3 AV-149 ST,3 Av-149 St,25,IRT,Bx,E 149th St,3rd Ave,,S/B,,Open,,,1,40.816201,-73.917712
 R311,3 AV-149 ST,3 Av-149 St,25,IRT,Bx,E 149th St,3rd Ave,,N/B,,Open,,,0,40.815964,-73.917865
-R312,JACKSON AV,Jackson Av,25,IRT,Bx,Westchester Ave,Jackson Ave,,Mez,,Open,,,1,40.816737,-73.907693
+R312,JACKSON AV,Jackson Av,25,IRT,Bx,Westchester Ave,Jackson Ave,,S/B,,Open,,,1,40.816737,-73.907693
+R313,JACKSON AV,Jackson Av,25,IRT,Bx,Westchester Ave,Jackson Ave,,N/B,,Open,R312,HEET,0,40.816299,-73.907895
 R314,PROSPECT AV,Prospect Av,25,IRT,Bx,Westchester Ave,Prospect Ave,,S/B,,Open,,,1,40.819749,-73.901792
 R315,PROSPECT AV,Prospect Av,25,IRT,Bx,Westchester Ave,Prospect Ave,,N/B,,Open,,,0,40.819584,-73.901526
 R316,INTERVALE AV,Intervale Av,25,IRT,Bx,Westchester Ave,Intervale Ave,,Mez,,Open,,,1,40.822220,-73.896717
@@ -792,8 +805,8 @@ R323,WEST FARMS SQ,West Farms Sq-E Tremont Av,25,IRT,Bx,Boston Rd,E Tremont Ave,
 R323A,WEST FARMS SQ,West Farms Sq-E Tremont Av,25,IRT,Bx,Boston Rd,E 178th St,,Mez,,Open,R323,HEET,0,40.840967,-73.879431
 R325,E 180 ST,E 180 St,25,IRT,Bx,White Plains Rd Line,E 180th St,,Mez,,Open,,,1,40.841620,-73.873178
 R326,BRONX PARK EAST,Bronx Park East,25,IRT,Bx,Birchall Ave,Sagamore St,,Mez,,Open,,,1,40.848982,-73.868383
-R327,PELHAM PKWY,Pelham Pkwy,25,IRT,Bx,White Plains Rd,Pelham Pkwy S,,Mez,,Open,,,1,40.856554,-73.867637
-R328,PELHAM PKWY,Pelham Pkwy,25,IRT,Bx,White Plains Rd,Pelham Pkwy N,,Mez,,Open,,,0,40.857930,-73.867605
+R327,PELHAM PKWY,Pelham Pkwy,25,IRT,Bx,White Plains Rd,Pelham Pkwy N,,Mez,,Open,,,0,40.857930,-73.867605
+R328,PELHAM PKWY,Pelham Pkwy,25,IRT,Bx,White Plains Rd,Pelham Pkwy S,,Mez,,Open,,,1,40.856554,-73.867637
 R329,ALLERTON AV,Allerton Av,25,IRT,Bx,White Plains Rd,Allerton Ave,,Mez,,Open,,,1,40.865435,-73.867360
 R330,BURKE AV,Burke Av,25,IRT,Bx,White Plains Rd,Burke Ave,,Mez,,Open,,,1,40.871443,-73.867174
 R331,GUN HILL RD,Gun Hill Rd,25,IRT,Bx,White Plains Rd,Gun Hill Rd,,Mez,,Open,,,1,40.877624,-73.866501
@@ -834,7 +847,8 @@ R505,VERNON-JACKSON,Vernon Blvd-Jackson Av,7,IRT,Q,50th Ave,Jackson Ave,,N/B,,Ex
 R506,VERNON-JACKSON,Vernon Blvd-Jackson Av,7,IRT,Q,50th Ave,Jackson Ave,,S/B,,Open,,,0,40.742543,-73.952684
 R507,HUNTERS PT AV,Hunters Point Av,7,IRT,Q,Flushing Line,49th Ave,,Mez,,Open,,,1,40.742401,-73.948177
 R508,COURT SQ,Court Sq,7,IRT,Q,23rd St,45th Rd,,Mez,,Open,,,1,40.746187,-73.945556
-R509,QUEENSBORO PLZ,Queensboro Plaza,7NQW,IRT,Q,Queens Plaza S,27th St,,Mez,,Open,,,1,40.750540,-73.940093
+R509,QUEENSBORO PLZ,Queensboro Plaza,7NQW,IRT,Q,Queens Plaza S,27th St,,Mez,,Open,,,1,40.750568,-73.940157
+R509A,QUEENSBORO PLZ,Queensboro Plaza,7NQW,IRT,Q,Queens Plaza S,27th St,E/S,Mez,,Open,R509,Adjacent C/A,0,40.750513,-73.940011
 R510,39 AV,39 Av-Dutch Kills,NQW,BMT,Q,31st St,39th Ave,,Mez,,Open,,,1,40.752697,-73.932905
 R511,36 AV,36 Av,NQW,BMT,Q,31st St,36th Ave,,Mez,,Open,,,1,40.756614,-73.929740
 R512,BROADWAY,Broadway,NQW,BMT,Q,31st St,Broadway,,Mez,,Open,,,1,40.761978,-73.925398
@@ -859,7 +873,7 @@ R530,111 ST,111 St,7,IRT,Q,Roosevelt Ave,111th St,,Mez,,Open,,,1,40.751572,-73.8
 R531,111 ST,111 St,7,IRT,Q,Roosevelt Ave,112th St,,Mez,,Closed,,,0,40.751967,-73.854577
 R532,METS-WILLETS PT,Mets-Willets Point,7,IRT,Q,Roosevelt Ave,Mets Plaza,,Mez,,Open,,,1,40.754961,-73.846017
 R532G,METS-WILLETS PT,Mets-Willets Point,7,IRT,Q,,,,,,Closed,,Pre-2010 closure,0,,
-R532H,METS-WILLETS PT,Mets-Willets Point,7,IRT,Q,Roosevelt Ave,Flushing Meadows Pedestrian Bridge,,S/B,,Open,,,0,40.754445,-73.845617
+R532H,METS-WILLETS PT,Mets-Willets Point,7,IRT,Q,Roosevelt Ave,Flushing Meadows Pedestrian Bridge,,N/B,,Open,,,0,40.754445,-73.845617
 R533,FLUSHING-MAIN,Flushing-Main St,7,IRT,Q,Roosevelt Ave,Main St,,Mez,,Open,,,1,40.759574,-73.830138
 R534,FLUSHING-MAIN,Flushing-Main St,7,IRT,Q,Roosevelt Ave,Union St,,Mez,,Open,,,1,40.759975,-73.828567
 R550,34 ST-HUDSON YD,34 St-Hudson Yards,7,IRT,M,11th Ave,W 34th St,,Mez,,Open,,,1,40.755188,-74.001495
@@ -916,12 +930,13 @@ R730,EASTCHSTER/DYRE,Eastchester-Dyre Av,5,IRT,Bx,Dyre Ave Line,Dyre Ave,,Mez,,O
 S101,ST. GEORGE,St George,1,SRT,SI,SIRR,Ferry Terminal Viaduct,,Mez,,Open,,,1,40.644067,-74.072981
 S101A,ST. GEORGE,St George,1,SRT,SI,SIRR,Richmond Terrace,,Mez,,Open,,,0,40.643501,-74.074419
 S102,TOMPKINSVILLE,Tompkinsville,1,SRT,SI,SIRR,Victory Blvd,,Mez,,Open,,,0,40.637627,-74.075029
-JFK01,HOWARD BCH JFK,Howard Beach,A,IND,Q,,,,,,Open,,,,,
-JFK02,HOWARD BCH JFK,Howard Beach,A,IND,Q,,,,,,Open,,,,,
+JFK01,HOWARD BCH JFK,Howard Beach,A,IND,Q,103rd St,159th Ave,Street,Mez,,Open,,,0,40.660495,-73.830297
+JFK02,HOWARD BCH JFK,Howard Beach,A,IND,Q,103rd St,159th Ave,Subway,Mez,,Open,,,0,40.660440,-73.830184
 JFK03,JFK JAMAICA CT1,Jamaica,E,IND,Q,94th Ave,Sutphin Blvd,,Mez,,Open,,,0,40.699271,-73.807576
-JFK04,JFK JAMAICA CT2,Jamaica,E,IND,Q,,,,,,Closed,,Pre-2010 closure,0,,
+JFK04,JFK JAMAICA CT2,Jamaica,E,IND,Q,,,,,,Vending,,,0,,
 LGA01,LGA AIRPORT CTB,LaGuardia Airport,,IRT,Q,,,,,,Vending,,,0,,
 LGA02,LGA AIRPORT CTB,LaGuardia Airport,,IRT,Q,,,,,,Vending,,,0,,
+LGA03,LGA AIRPORT CTB,LaGuardia Airport,,IRT,Q,,,,,,Vending,,,0,,
 LI001,LIB-HEMPSTEAD,Hempstead Transit Center,,LIB,,,"68 W Columbia St, Hempstead, NY 11550",,,,Vending,,,0,40.711278,-73.624459
 MCB1,METROCARD BUS 1,MetroCard Bus,,BMT,,,,,,,Vending,,,0,,
 MCB2,METROCARD BUS 2,MetroCard Bus,,BMT,,,,,,,Vending,,,0,,
